@@ -1,0 +1,4 @@
+2026-01-17 15:08:37 | INFO | __init__:<module>:9 - Loguru logging initialized
+2026-01-17 15:10:52 | INFO | __init__:<module>:9 - Loguru logging initialized
+2026-01-17 15:12:09 | INFO | __init__:<module>:9 - Loguru logging initialized
+2026-01-17 15:12:10 | INFO | main:<module>:17 - Movies: 25
