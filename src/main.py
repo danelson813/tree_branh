@@ -4,7 +4,7 @@ from loguru import logger
 import requests
 from selectolax.lexbor import LexborHTMLParser
 from fake_useragent import UserAgent
-from src.helpers.utils import create_df, send_2db, create_csv
+from src.helpers.utils import create_df, send_2db, create_csv, check_db
 
 url = "https://www.imdb.com/chart/top/?ref_=hm_nv_menu"
 ua = UserAgent()
@@ -39,3 +39,4 @@ if __name__ == "__main__":
         print(film)
     send_2db(create_df(films))
     create_csv(create_df(films))
+    check_db()
